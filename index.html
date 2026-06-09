@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIZK4YOU APP</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#2e004f,#6a0dad,#c084fc);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+color:white;
+}
+
+.lightning{
+position:absolute;
+width:4px;
+height:140px;
+background:#d8b4fe;
+box-shadow:0 0 15px #d8b4fe,0 0 30px #c084fc;
+animation:flash 3s infinite;
+opacity:0;
+}
+
+.lightning:nth-child(1){left:15%;animation-delay:0s;}
+.lightning:nth-child(2){left:50%;animation-delay:1s;}
+.lightning:nth-child(3){left:80%;animation-delay:2s;}
+
+@keyframes flash{
+0%,90%,100%{opacity:0;transform:translateY(-200px);}
+95%{opacity:1;transform:translateY(700px);}
+}
+
+.card{
+width:90%;
+max-width:420px;
+padding:25px;
+text-align:center;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(12px);
+border-radius:25px;
+border:1px solid rgba(255,255,255,.15);
+}
+
+.logo{
+font-size:80px;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:14px;
+margin-top:12px;
+border-radius:15px;
+text-decoration:none;
+font-weight:bold;
+background:#c084fc;
+color:white;
+}
+
+.ownerbtn{
+background:#6a0dad;
+}
+
+.section{
+margin-top:20px;
+padding:15px;
+border-radius:15px;
+background:rgba(255,255,255,.08);
+}
+</style>
+</head>
+<body>
+
+<div class="lightning"></div>
+<div class="lightning"></div>
+<div class="lightning"></div>
+
+<div class="card">
+
+<div class="logo">⚡</div>
+
+<h1>FIZK4YOU APP</h1>
+
+<p>OWNER : FIZK4YOU</p>
+
+<div class="section">
+<h3>🟢 ONLINE</h3>
+<p>Server Aktif</p>
+</div>
+
+<div class="section">
+<h3>⚡ PILIH MENU</h3>
+
+<a href="#" class="btn">🌀 DELAY INVIS</a>
+
+<a href="#" class="btn">💜 DELAY HARD</a>
+
+<a href="#" class="btn">📱 BLANK IP</a>
+
+</div>
+
+<a href="https://t.me/fizk4you" class="btn ownerbtn">
+💬 CHAT OWNER
+</a>
+
+<p style="margin-top:15px;">
+© 2026 FIZK4YOU OFFICIAL
+</p>
+
+</div>
+
+</body>
+</html>
